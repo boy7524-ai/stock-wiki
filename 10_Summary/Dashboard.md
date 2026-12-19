@@ -41,7 +41,6 @@
 - 📅 2026-12-19(토) KOSPI/KOSDAQ·TSE·미국 휴장 — 종가 미갱신. 🚫 query1.finance.yahoo.com 등 가격 소스 DNS 차단(세션 네트워크 허용 필요) — WebSearch만 사용
 - ℹ️ [엔비디아·록히드마틴] WebSearch fallback 사용 (12/15, 12/16 종가) — 나머지 종목은 전일 값 유지
 - 💱 USD/KRW 또는 JPY/KRW 환율 갱신 실패 — 전일 환율 사용 (USD/KRW: 1,326 / JPY/KRW: 8.8974)
-- 💱 USD/KRW 또는 JPY/KRW 환율 갱신 실패 — 전일 환율 사용 (USD/KRW: 1,326 / JPY/KRW: 8.8974)
 
 ---
 *Powered by 21시 routine · 데이터 출처: Yahoo Finance v8 API / FnGuide / Investing.com / StockAnalysis.com / WebSearch cascade*

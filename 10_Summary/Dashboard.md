@@ -3,9 +3,6 @@
 
 📅 1/2(토) 주말 — KOSPI/KOSDAQ·TSE·미국 시장 모두 휴장, 종가 미갱신
 
-## ⚠️ 경고
-📡 Yahoo Finance(query1.finance.yahoo.com) DNS 차단 지속 — 네트워크 허용 필요, 환율·가격 cascade 불가 (전일 값 유지)
-
 ## 📊 포트폴리오 요약
 - 총 매수금액: 0 원
 - 총 평가금액: 0 원
@@ -43,7 +40,7 @@
 
 ## ⚠️ 경고
 
-- 🚫 Yahoo·FnGuide DNS 차단 지속(1/1 재확인, 네트워크 허용 필요) —  기존: Yahoo(query1.finance.yahoo.com)·FnGuide(wcomp.fnguide.com) 호스트 DNS 차단 지속 — 네트워크 허용 도메인 추가 필요. 가격 갱신 실패, 전 종목 전일 값 유지 (WebSearch로도 12/30 종가·신규 공시 미확인)
+- 🚫 Yahoo·FnGuide DNS 차단 지속(1/2 재확인, 네트워크 허용 필요) —  기존: Yahoo(query1.finance.yahoo.com)·FnGuide(wcomp.fnguide.com) 호스트 DNS 차단 지속 — 네트워크 허용 도메인 추가 필요. 가격 갱신 실패, 전 종목 전일 값 유지 (WebSearch로도 12/30 종가·신규 공시 미확인)
 - 📡 14개 전 종목 모든 소스 실패(A.1:차단 A.2:차단 A.3:미시도(동일 차단 가정) A.4:날짜불일치) — 각 종목 업데이트 필드의 이전 날짜 값 표시 중
 - 💱 USD/KRW 또는 JPY/KRW 환율 갱신 실패 — 전일 환율 사용 (USD/KRW: 1,326 / JPY/KRW: 8.8974)
 
